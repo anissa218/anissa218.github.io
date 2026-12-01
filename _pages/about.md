@@ -18,4 +18,4 @@ I'm broadly interested in how ML models need to be adapted because of the non-i.
 
 Outside of research, I spend a lot of (too much?) time exercising, particularly running, playing tennis, and skiing.
 
-I am on the job market for research scientist roles starting May 2027. I'm always also happy to connect and discuss my/your research, so please reach out if any of the above sounds interesting! 
+I'm always happy to connect and discuss my/your research, and am also on the job market for research scientist roles starting May 2027, so please reach out if any of the above sounds interesting!
